@@ -15,3 +15,4 @@ Sinh từ `git log` bằng tập lệnh của dự án.
 | b12e66e | 02/12/2026 09:39 | Hoàng Xuân Anh | docs: tài liệu dự án (yêu cầu, thiết kế, kiểm thử, hướng dẫn) và báo cáo kiểm thử từ kết quả chạy thật |
 | 0800328 | 02/12/2026 09:47 | Hoàng Xuân Anh | docs: cập nhật phân công (Xuân Anh lập trình, Tuấn thiết kế/kiểm thử) |
 | 8cd06a4 | 02/12/2026 14:21 | Hoàng Xuân Anh | test: chạy tích hợp trên Supabase thật (11/11); sửa chính sách đọc du_an (0002); thêm ảnh chụp màn hình; báo cáo bản v2 |
+| f2f7045 | 02/12/2026 14:32 | Hoàng Xuân Anh | docs: báo cáo bản v2 có link minh chứng tới kho Git |
