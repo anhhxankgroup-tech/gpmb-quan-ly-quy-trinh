@@ -1,6 +1,6 @@
 # Kế hoạch Sprint
 
-Phương pháp Scrum, tính từ 23/11/2026 (bắt đầu học) đến 05/12/2026 (thi). Product Owner: Hoàng Xuân Anh (RAI). Scrum Master: Nguyễn Văn Tuấn (DT). Xuân Anh làm toàn bộ việc trên Git (thiết kế, mã, kiểm thử, tài liệu); Tuấn rà soát và chạy thử theo kịch bản.
+Phương pháp Scrum, tính từ 23/11/2026 (bắt đầu học) đến 05/12/2026 (thi). Product Owner: Hoàng Xuân Anh (RAI). Scrum Master: Nguyễn Văn Tuấn (DT). Xuân Anh lập trình và quản trị kho Git; Tuấn thiết kế, kiểm thử hệ thống, viết hướng dẫn (Xuân Anh đưa sản phẩm của Tuấn vào kho).
 
 | Sprint | Thời gian | Mục tiêu |
 |---|---|---|
