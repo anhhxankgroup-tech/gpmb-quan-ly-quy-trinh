@@ -508,98 +508,98 @@
   "ma": "TC70",
   "nd": "đăng nhập đúng vào được, sai mật khẩu bị từ chối (FR26)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC71",
   "nd": "cán bộ tạo dự án và 15 bước (FR01)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC72",
   "nd": "lập hồ sơ hộ, thửa đất, kiểm đếm; tính ra đúng 104.228.000 đ (FR02 - FR08, NFR01)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC73",
   "nd": "lưu phương án thành phiên bản, không trùng phiên bản (FR09)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC74",
   "nd": "cập nhật bước của hộ và dự án (FR11, FR12)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC75",
   "nd": "ghi nhận chi trả và giấy tờ theo bước (FR17, FR18)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC76",
   "nd": "cán bộ khác không thấy và không sửa được dữ liệu hộ (NFR03)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC77",
   "nd": "lãnh đạo xem được mọi dự án và duyệt được bước (FR16)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC78",
   "nd": "quản trị không xem được dữ liệu hộ nhưng đọc được tham số và nhật ký (FR22 - FR25, NFR03)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC79",
   "nd": "quản trị sửa được tham số, cán bộ thì không (FR24)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  },
  {
   "tep": "tich-hop.test.ts",
   "ma": "TC80",
   "nd": "tài khoản bị khoá không còn dữ liệu (FR22)",
   "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
-  "trangThai": "skipped",
-  "ok": false,
-  "ket": "CHƯA CHẠY"
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
  }
 ]

@@ -238,8 +238,10 @@ create policy profiles_quan_tri on public.profiles for all to authenticated
 
 -- du_an
 drop policy if exists du_an_doc on public.du_an;
+-- Không gọi hàm co_quyen_xem(id) ở đây: khi INSERT ... RETURNING, hàm đọc bảng du_an không thấy dòng vừa thêm nên bị từ chối.
 create policy du_an_doc on public.du_an for select to authenticated
-  using (public.co_quyen_xem(id) or public.vai_tro_hien_tai() = 'quan_tri');
+  using (public.vai_tro_hien_tai() in ('lanh_dao', 'quan_tri')
+         or (can_bo_phu_trach = auth.uid() and public.vai_tro_hien_tai() = 'can_bo'));
 drop policy if exists du_an_them on public.du_an;
 create policy du_an_them on public.du_an for insert to authenticated
   with check (public.vai_tro_hien_tai() = 'can_bo' and can_bo_phu_trach = auth.uid());

@@ -2,7 +2,7 @@
 
 Ngày chạy: 2026-12-02. Công cụ: Vitest (lệnh `npm test`). Kết quả là kết quả chạy thật, sinh tự động bởi `scripts/bao-cao-kiem-thu.mjs`.
 
-**Đã chạy 56 ca: đạt 56, hỏng 0, tỷ lệ đạt 100.0%.** Có 11 ca chưa chạy (kiểm thử tích hợp cần khoá Supabase, xem README).
+**Đã chạy 67 ca: đạt 67, hỏng 0, tỷ lệ đạt 100.0%.**
 
 | Mã | Nhóm | Nội dung ca kiểm thử | Tệp | Kết quả |
 |---|---|---|---|---|
@@ -62,14 +62,14 @@ Ngày chạy: 2026-12-02. Công cụ: Vitest (lệnh `npm test`). Kết quả l�
 | TC60 | Nhật ký hoạt động (FR25) | sửa hộ được ghi nhật ký kèm người sửa | db.test.ts | ĐẠT |
 | TC61 | Nhật ký hoạt động (FR25) | chỉ quản trị xem được nhật ký | db.test.ts | ĐẠT |
 | TC62 | Nhật ký hoạt động (FR25) | cán bộ không xoá hay sửa được nhật ký | db.test.ts | ĐẠT |
-| TC70 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | đăng nhập đúng vào được, sai mật khẩu bị từ chối (FR26) | tich-hop.test.ts | CHƯA CHẠY |
-| TC71 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | cán bộ tạo dự án và 15 bước (FR01) | tich-hop.test.ts | CHƯA CHẠY |
-| TC72 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | lập hồ sơ hộ, thửa đất, kiểm đếm; tính ra đúng 104.228.000 đ (FR02 - FR08, NFR01) | tich-hop.test.ts | CHƯA CHẠY |
-| TC73 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | lưu phương án thành phiên bản, không trùng phiên bản (FR09) | tich-hop.test.ts | CHƯA CHẠY |
-| TC74 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | cập nhật bước của hộ và dự án (FR11, FR12) | tich-hop.test.ts | CHƯA CHẠY |
-| TC75 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | ghi nhận chi trả và giấy tờ theo bước (FR17, FR18) | tich-hop.test.ts | CHƯA CHẠY |
-| TC76 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | cán bộ khác không thấy và không sửa được dữ liệu hộ (NFR03) | tich-hop.test.ts | CHƯA CHẠY |
-| TC77 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | lãnh đạo xem được mọi dự án và duyệt được bước (FR16) | tich-hop.test.ts | CHƯA CHẠY |
-| TC78 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | quản trị không xem được dữ liệu hộ nhưng đọc được tham số và nhật ký (FR22 - FR25, NFR03) | tich-hop.test.ts | CHƯA CHẠY |
-| TC79 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | quản trị sửa được tham số, cán bộ thì không (FR24) | tich-hop.test.ts | CHƯA CHẠY |
-| TC80 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | tài khoản bị khoá không còn dữ liệu (FR22) | tich-hop.test.ts | CHƯA CHẠY |
+| TC70 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | đăng nhập đúng vào được, sai mật khẩu bị từ chối (FR26) | tich-hop.test.ts | ĐẠT |
+| TC71 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | cán bộ tạo dự án và 15 bước (FR01) | tich-hop.test.ts | ĐẠT |
+| TC72 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | lập hồ sơ hộ, thửa đất, kiểm đếm; tính ra đúng 104.228.000 đ (FR02 - FR08, NFR01) | tich-hop.test.ts | ĐẠT |
+| TC73 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | lưu phương án thành phiên bản, không trùng phiên bản (FR09) | tich-hop.test.ts | ĐẠT |
+| TC74 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | cập nhật bước của hộ và dự án (FR11, FR12) | tich-hop.test.ts | ĐẠT |
+| TC75 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | ghi nhận chi trả và giấy tờ theo bước (FR17, FR18) | tich-hop.test.ts | ĐẠT |
+| TC76 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | cán bộ khác không thấy và không sửa được dữ liệu hộ (NFR03) | tich-hop.test.ts | ĐẠT |
+| TC77 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | lãnh đạo xem được mọi dự án và duyệt được bước (FR16) | tich-hop.test.ts | ĐẠT |
+| TC78 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | quản trị không xem được dữ liệu hộ nhưng đọc được tham số và nhật ký (FR22 - FR25, NFR03) | tich-hop.test.ts | ĐẠT |
+| TC79 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | quản trị sửa được tham số, cán bộ thì không (FR24) | tich-hop.test.ts | ĐẠT |
+| TC80 | Tích hợp trên Supabase thật (luồng A, B, C và quản trị) | tài khoản bị khoá không còn dữ liệu (FR22) | tich-hop.test.ts | ĐẠT |
