@@ -1,0 +1,40 @@
+@startmindmap chucnang-gpmb-1
+!include common.inc
+* Hệ thống quản lý quy trình GPMB\n(nhóm 1 và 2)
+** 1. Dự án và hồ sơ hộ\n(luồng A)
+*** FR01 Quản lý dự án
+*** FR02 Lập hồ sơ hộ
+*** FR03 Ghi nhận thửa đất
+** 2. Kiểm đếm và tính\nbồi thường (luồng B)
+*** FR04 Kiểm đếm cây, hoa màu,\nvật kiến trúc
+*** FR05 Bồi thường về đất
+*** FR06 Bồi thường hoa màu, cây
+*** FR07 Hỗ trợ chuyển đổi nghề
+*** FR08 Hỗ trợ ổn định đời sống
+*** FR21 Thưởng bàn giao mặt bằng
+*** FR09 Biểu tổng hợp phương án
+*** FR10 Kiểm tra phương án
+@endmindmap
+
+@startmindmap chucnang-gpmb-2
+!include common.inc
+* Hệ thống quản lý quy trình GPMB\n(nhóm 3, 4 và 5)
+** 3. Theo dõi tiến độ\n(luồng C)
+*** FR11 Trạng thái bước\ntheo dự án
+*** FR12 Bước của từng hộ
+*** FR13 Cảnh báo đến hạn, trễ hạn
+*** FR14 Kiểm tra thiếu bước,\nthiếu biên bản
+*** FR15 Ý kiến hộ, vận động,\ncưỡng chế
+*** FR16 Duyệt kế hoạch, phương án
+*** FR17 Ghi nhận chi trả
+** 4. Hồ sơ và báo cáo
+*** FR18 Hồ sơ, văn bản theo bước
+*** FR19 Báo cáo tuần tự động
+*** FR20 Tạo văn bản từ mẫu
+** 5. Quản trị hệ thống
+*** FR22 Quản lý người dùng
+*** FR23 Phân quyền theo vai trò
+*** FR24 Quản lý tham số tính
+*** FR25 Nhật ký hoạt động
+*** FR26 Đăng nhập, đổi mật khẩu
+@endmindmap

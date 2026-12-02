@@ -1,0 +1,115 @@
+@startuml erd-gpmb-1
+!pragma layout smetana
+!include common.inc
+hide circle
+left to right direction
+entity profiles {
+  * id : uuid <<PK>>
+  --
+  ho_ten, vai_tro, khoa
+}
+entity du_an {
+  * id : uuid <<PK>>
+  --
+  # can_bo_phu_trach
+  ten, dia_ban
+  ngay_bat_dau, tong_ngay_toi_da
+}
+entity ho {
+  * id : uuid <<PK>>
+  --
+  # du_an_id
+  ma_ho, ten_chu_ho, dia_chi
+  khau_giao, khau_phat_sinh, khau_trung
+  tong_dien_tich_so_huu
+  phai_di_chuyen_cho_o, dot
+}
+entity thua_dat {
+  * id : uuid <<PK>>
+  --
+  # ho_id
+  so_to, so_thua, xu_dong
+  dat_nong_nghiep
+  dien_tich_thu_hoi, don_gia
+}
+entity kiem_dem {
+  * id : uuid <<PK>>
+  --
+  # ho_id
+  loai, ten, don_vi
+  so_luong, don_gia
+}
+entity phuong_an {
+  * id : uuid <<PK>>
+  --
+  # ho_id
+  phien_ban, ket_qua, tong
+}
+entity chi_tra {
+  * id : uuid <<PK>>
+  --
+  # ho_id
+  so_tien, ngay, so_phieu_chi
+}
+profiles ||--o{ du_an : phụ trách
+du_an ||--o{ ho : có
+ho ||--o{ thua_dat : có
+ho ||--o{ kiem_dem : có
+ho ||--o{ phuong_an : tính
+ho ||--o{ chi_tra : nhận
+@enduml
+
+@startuml erd-gpmb-2
+!pragma layout smetana
+!include common.inc
+hide circle
+left to right direction
+entity du_an {
+  * id : uuid <<PK>>
+  --
+  ten, can_bo_phu_trach
+}
+entity ho {
+  * id : uuid <<PK>>
+  --
+  du_an_id, ma_ho
+}
+entity buoc_du_an {
+  * du_an_id, so_buoc <<PK>>
+  --
+  trang_thai
+  ngay_bat_dau, ngay_hoan_thanh
+  da_duyet, nguoi_duyet
+}
+entity buoc_ho {
+  * ho_id, so_buoc <<PK>>
+  --
+  trang_thai
+  ngay_bat_dau, ngay_hoan_thanh
+  y_kien
+}
+entity giay_to_buoc {
+  * id : uuid <<PK>>
+  --
+  # du_an_id, ho_id (tuỳ chọn)
+  so_buoc, loai
+  ten_tep, duong_dan, ngay
+}
+entity tham_so_tinh {
+  * ma <<PK>>
+  --
+  gia_tri, don_vi
+  hieu_luc_tu, can_cu
+}
+entity nhat_ky {
+  * id <<PK>>
+  --
+  nguoi_dung, hanh_dong
+  bang, ban_ghi, noi_dung
+}
+du_an ||--|{ buoc_du_an : gồm 15 bước
+ho ||--|{ buoc_ho : gồm 15 bước
+du_an ||--o{ ho : có
+du_an ||--o{ giay_to_buoc : lưu
+ho ||--o{ giay_to_buoc : lưu
+@enduml

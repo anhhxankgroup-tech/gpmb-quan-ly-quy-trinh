@@ -1,0 +1,57 @@
+@startuml usecase-gpmb
+!pragma layout smetana
+!include common.inc
+actor "Cán bộ GPMB" as CB
+actor "Lãnh đạo Ban" as LD
+actor "Quản trị hệ thống" as AD
+rectangle "Hệ thống quản lý quy trình giải phóng mặt bằng" {
+  usecase "UC01 Quản lý dự án" as U1
+  usecase "UC02 Lập hồ sơ hộ bị thu hồi\n(hộ, thửa đất, nhân khẩu)" as U2
+  usecase "UC03 Theo dõi tiến độ\n15 bước theo hộ/dự án" as U3
+  usecase "UC04 Cảnh báo việc đến hạn,\ntrễ hạn" as U4
+  usecase "UC05 Kiểm đếm đất, cây,\ntài sản" as U5
+  usecase "UC06 Tính bồi thường,\nhỗ trợ" as U6
+  usecase "UC07 Lập biểu tổng hợp\nphương án" as U7
+  usecase "UC08 Quản lý hồ sơ,\nvăn bản theo bước" as U8
+  usecase "UC09 Lập báo cáo tiến độ\ntự động" as U9
+  usecase "UC10 Duyệt kế hoạch,\nphương án" as U10
+  usecase "UC11 Kiểm tra phương án\nvà quy trình" as U11
+  usecase "UC12 Ghi nhận chi trả" as U12
+  usecase "UC13 Quản lý người dùng\nvà phân quyền" as U13
+  usecase "UC14 Quản lý tham số tính" as U14
+  usecase "UC15 Xem nhật ký\nhoạt động" as U15
+}
+U1 -[hidden]down-> U2
+U2 -[hidden]down-> U5
+U5 -[hidden]down-> U6
+U6 -[hidden]down-> U7
+U7 -[hidden]down-> U11
+U3 -[hidden]down-> U4
+U4 -[hidden]down-> U8
+U8 -[hidden]down-> U9
+U9 -[hidden]down-> U10
+U10 -[hidden]down-> U12
+U12 -[hidden]down-> U13
+U11 -[hidden]down-> U14
+U14 -[hidden]down-> U15
+CB --> U1
+CB --> U2
+CB --> U3
+CB --> U5
+CB --> U6
+CB --> U7
+CB --> U8
+CB --> U9
+CB --> U12
+LD --> U3
+LD --> U9
+LD --> U10
+LD --> U11
+AD --> U13
+AD --> U14
+AD --> U15
+U3 ..> U4 : <<include>>
+U6 ..> U5 : <<include>>
+U7 ..> U6 : <<include>>
+U11 ..> U7 : <<include>>
+@enduml

@@ -1,0 +1,605 @@
+[
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC01",
+  "nd": "ví dụ hộ ông A ra đúng 104.228.000 đ",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC02",
+  "nd": "từng khoản của hộ ông A (FR05 - FR08)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC03",
+  "nd": "bồi thường đất nhân hệ số K (FR05)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC04",
+  "nd": "hỗ trợ chuyển đổi nghề: 5 x giá đất nông nghiệp (FR07), 775.000 đ/m²",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC05",
+  "nd": "đất không phải nông nghiệp không được hỗ trợ chuyển đổi nghề (FR07)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC06",
+  "nd": "khẩu trùng chỉ tính một lần (FR02, FR08)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC07",
+  "nd": "số tháng ổn định đời sống theo tỷ lệ thu hồi, không phải di chuyển (FR08)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC08",
+  "nd": "phải di chuyển chỗ ở thì gấp đôi thời gian (Điều 17)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC09",
+  "nd": "tỷ lệ thu hồi khi chưa có tổng diện tích bằng 0, không lỗi chia cho 0",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC10",
+  "nd": "hỗ trợ gạo dùng tham số, đổi giá gạo thì đổi kết quả (FR24)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC11",
+  "nd": "thưởng bàn giao trong 10 ngày: 10.000 đ/m², tối đa 10 triệu (FR21)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC12",
+  "nd": "bàn giao quá 10 ngày hoặc chưa bàn giao không được thưởng (FR21)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC13",
+  "nd": "kết quả liệt kê từng bước tính để cán bộ đối chiếu (tính quan sát được)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC14",
+  "nd": "hộ có hai thửa: cộng đủ cả hai (FR03, FR05)",
+  "nhom": "Bộ tính bồi thường, hỗ trợ (NFR01, FR05 - FR08, FR21)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC15",
+  "nd": "có đủ 15 bước theo Quyết định 105/2026",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC16",
+  "nd": "thời hạn luật định: niêm yết 10 ngày, lấy ý kiến 30, thẩm định 30 (FR13)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC17",
+  "nd": "hạn chót = ngày bắt đầu + thời hạn (FR13)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC18",
+  "nd": "cộng ngày qua cuối tháng, cuối năm",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC19",
+  "nd": "bước quá hạn hiển thị trễ hạn, bước đã xong thì không (FR13)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC20",
+  "nd": "đúng hạn chót chưa tính là trễ (biên)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC21",
+  "nd": "cảnh báo sắp đến hạn khi còn không quá 3 ngày (FR13)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC22",
+  "nd": "cảnh báo nhảy bước: làm bước 6 khi bước 5 chưa xong (FR14)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC23",
+  "nd": "cảnh báo thiếu biên bản họp ở bước 2 đã xong (FR14, PV-01 c3)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC24",
+  "nd": "có đủ giấy tờ thì không cảnh báo thiếu (FR14)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC25",
+  "nd": "bước 14, 15 tuỳ chọn không bị coi là nhảy bước hay thiếu bước",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC26",
+  "nd": "vượt mốc tổng thời hạn do Ban đặt (FR13)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC27",
+  "nd": "tỷ lệ hoàn thành tính trên 13 bước bắt buộc (FR11)",
+  "nhom": "Theo dõi 15 bước (FR11 - FR14)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC28",
+  "nd": "hộ hợp lệ không có vấn đề (FR10)",
+  "nhom": "Kiểm tra phương án và tổng hợp (FR09, FR10)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC29",
+  "nd": "phát hiện hộ chưa có thửa đất (FR10)",
+  "nhom": "Kiểm tra phương án và tổng hợp (FR09, FR10)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC30",
+  "nd": "phát hiện diện tích thu hồi lớn hơn diện tích sở hữu (FR10)",
+  "nhom": "Kiểm tra phương án và tổng hợp (FR09, FR10)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC31",
+  "nd": "cảnh báo thiếu tổng diện tích sở hữu và thiếu nhân khẩu (FR10)",
+  "nhom": "Kiểm tra phương án và tổng hợp (FR09, FR10)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC32",
+  "nd": "phát hiện đơn giá đất bằng 0 (FR10)",
+  "nhom": "Kiểm tra phương án và tổng hợp (FR09, FR10)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC33",
+  "nd": "tổng hợp theo đợt cộng đúng số hộ và tiền (FR09)",
+  "nhom": "Kiểm tra phương án và tổng hợp (FR09, FR10)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "engine.test.ts",
+  "ma": "TC34",
+  "nd": "báo cáo gạch đầu dòng theo từng dự án, chỉ phần GPMB",
+  "nhom": "Báo cáo tuần (FR19)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC40",
+  "nd": "có tài khoản mới thì tự tạo hồ sơ với vai trò mặc định là cán bộ (FR22)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC41",
+  "nd": "tham số tính mặc định có đủ 9 mục kèm văn bản căn cứ (FR24)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC42",
+  "nd": "không cho trùng mã hộ trong một dự án (FR02)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC43",
+  "nd": "khẩu trùng không được lớn hơn số khẩu mỗi loại (FR02)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC44",
+  "nd": "diện tích thu hồi phải lớn hơn 0 (FR03)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC45",
+  "nd": "số bước phải từ 1 đến 15 (FR11)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC46",
+  "nd": "ngày hoàn thành không trước ngày bắt đầu (FR11)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC47",
+  "nd": "số tiền chi trả phải lớn hơn 0 (FR17)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC48",
+  "nd": "xoá dự án thì xoá luôn hộ và thửa đất của dự án (toàn vẹn tham chiếu)",
+  "nhom": "Cơ sở dữ liệu: cấu trúc và ràng buộc (NFR04)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC50",
+  "nd": "cán bộ phụ trách thấy hộ của dự án mình",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC51",
+  "nd": "cán bộ khác không thấy hộ của dự án người khác (dữ liệu cá nhân)",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC52",
+  "nd": "lãnh đạo thấy hộ của mọi dự án",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC53",
+  "nd": "quản trị hệ thống không xem được dữ liệu cá nhân của hộ",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC54",
+  "nd": "cán bộ khác không sửa được hộ của dự án người khác",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC55",
+  "nd": "cán bộ không tạo được dự án mang tên người khác phụ trách",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC56",
+  "nd": "cán bộ tạo được dự án do mình phụ trách (FR01)",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC57",
+  "nd": "cán bộ không sửa được tham số tính, quản trị sửa được (FR24)",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC58",
+  "nd": "quản trị gán cán bộ phụ trách dự án (FR23) nhưng cán bộ thường thì không đổi được",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC59",
+  "nd": "lãnh đạo duyệt được bước của dự án nhưng không sửa được hộ (FR16)",
+  "nhom": "Phân quyền theo dòng (FR23, NFR03)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC60",
+  "nd": "sửa hộ được ghi nhật ký kèm người sửa",
+  "nhom": "Nhật ký hoạt động (FR25)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC61",
+  "nd": "chỉ quản trị xem được nhật ký",
+  "nhom": "Nhật ký hoạt động (FR25)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "db.test.ts",
+  "ma": "TC62",
+  "nd": "cán bộ không xoá hay sửa được nhật ký",
+  "nhom": "Nhật ký hoạt động (FR25)",
+  "trangThai": "passed",
+  "ok": true,
+  "ket": "ĐẠT"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC70",
+  "nd": "đăng nhập đúng vào được, sai mật khẩu bị từ chối (FR26)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC71",
+  "nd": "cán bộ tạo dự án và 15 bước (FR01)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC72",
+  "nd": "lập hồ sơ hộ, thửa đất, kiểm đếm; tính ra đúng 104.228.000 đ (FR02 - FR08, NFR01)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC73",
+  "nd": "lưu phương án thành phiên bản, không trùng phiên bản (FR09)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC74",
+  "nd": "cập nhật bước của hộ và dự án (FR11, FR12)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC75",
+  "nd": "ghi nhận chi trả và giấy tờ theo bước (FR17, FR18)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC76",
+  "nd": "cán bộ khác không thấy và không sửa được dữ liệu hộ (NFR03)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC77",
+  "nd": "lãnh đạo xem được mọi dự án và duyệt được bước (FR16)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC78",
+  "nd": "quản trị không xem được dữ liệu hộ nhưng đọc được tham số và nhật ký (FR22 - FR25, NFR03)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC79",
+  "nd": "quản trị sửa được tham số, cán bộ thì không (FR24)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ },
+ {
+  "tep": "tich-hop.test.ts",
+  "ma": "TC80",
+  "nd": "tài khoản bị khoá không còn dữ liệu (FR22)",
+  "nhom": "Tích hợp trên Supabase thật (luồng A, B, C và quản trị)",
+  "trangThai": "skipped",
+  "ok": false,
+  "ket": "CHƯA CHẠY"
+ }
+]

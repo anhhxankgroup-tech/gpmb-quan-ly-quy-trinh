@@ -1,0 +1,171 @@
+@startuml kien-truc-gpmb
+!include common.inc
+skinparam componentStyle rectangle
+node "Máy tính, điện thoại\n(trình duyệt web)" as N1 {
+  [Giao diện người dùng\n(HTML do máy chủ dựng)] as UI
+}
+node "Máy chủ ứng dụng Next.js" as N2 {
+  package "Lớp trình bày (app/)" {
+    [Màn hình\n(Server Components)] as P1
+    [Thao tác ghi\n(Server Actions)] as P2
+    [Báo cáo Word,\nxuất CSV (Route Handlers)] as P3
+  }
+  package "Lớp nghiệp vụ (lib/engine/)" {
+    [Tính bồi thường,\nhỗ trợ] as B1
+    [Theo dõi 15 bước,\ncảnh báo] as B2
+    [Kiểm tra\nphương án] as B3
+    [Dựng báo cáo tuần] as B4
+  }
+  package "Lớp truy cập dữ liệu (lib/)" {
+    [Kết nối Supabase,\nxác thực, nạp dữ liệu] as D1
+  }
+}
+node "Supabase (đám mây)" as N3 {
+  [Supabase Auth\n(đăng nhập, phiên)] as A1
+  database "Postgres\nRLS, ràng buộc,\nnhật ký" as DB
+}
+UI --> P1 : HTTPS
+UI --> P2 : HTTPS
+UI --> P3 : HTTPS
+P1 --> B1
+P1 --> B2
+P1 --> B3
+P2 --> B1
+P3 --> B4
+P3 --> B2
+B1 ..> D1
+B2 ..> D1
+P1 --> D1
+P2 --> D1
+D1 --> A1 : JWT
+D1 --> DB : SQL qua API
+@enduml
+
+@startuml erd-gpmb
+!pragma layout smetana
+!include common.inc
+hide circle
+left to right direction
+entity profiles {
+  * id : uuid <<PK, FK auth.users>>
+  --
+  ho_ten : text
+  vai_tro : quan_tri | lanh_dao | can_bo
+  khoa : boolean
+}
+entity du_an {
+  * id : uuid <<PK>>
+  --
+  ten : text
+  dia_ban : text
+  # can_bo_phu_trach : uuid
+  ngay_bat_dau : date
+  tong_ngay_toi_da : int
+}
+entity ho {
+  * id : uuid <<PK>>
+  --
+  # du_an_id : uuid
+  ma_ho : text <<unique trong dự án>>
+  ten_chu_ho : text
+  khau_giao, khau_phat_sinh, khau_trung : int
+  tong_dien_tich_so_huu : numeric
+  phai_di_chuyen_cho_o : boolean
+  dot : int
+}
+entity thua_dat {
+  * id : uuid <<PK>>
+  --
+  # ho_id : uuid
+  so_to, so_thua, xu_dong : text
+  dat_nong_nghiep : boolean
+  dien_tich_thu_hoi : numeric
+  don_gia : numeric
+}
+entity kiem_dem {
+  * id : uuid <<PK>>
+  --
+  # ho_id : uuid
+  loai : hoa_mau | cay | vat_kien_truc
+  ten, so_luong, don_gia
+}
+entity phuong_an {
+  * id : uuid <<PK>>
+  --
+  # ho_id : uuid
+  phien_ban : int
+  ket_qua : jsonb
+  tong : bigint
+}
+entity buoc_du_an {
+  * du_an_id, so_buoc : <<PK>>
+  --
+  trang_thai, ngay_bat_dau, ngay_hoan_thanh
+  da_duyet : boolean
+}
+entity buoc_ho {
+  * ho_id, so_buoc : <<PK>>
+  --
+  trang_thai, ngay_bat_dau, ngay_hoan_thanh
+  y_kien : dong_y | khong_dong_y | khac
+}
+entity giay_to_buoc {
+  * id : uuid <<PK>>
+  --
+  # du_an_id, ho_id (tuỳ chọn)
+  so_buoc : int
+  loai, ten_tep, duong_dan
+}
+entity chi_tra {
+  * id : uuid <<PK>>
+  --
+  # ho_id : uuid
+  so_tien : bigint
+  ngay : date
+}
+entity tham_so_tinh {
+  * ma : text <<PK>>
+  --
+  gia_tri : numeric
+  hieu_luc_tu : date
+  can_cu : text
+}
+entity nhat_ky {
+  * id : bigint <<PK>>
+  --
+  nguoi_dung, hanh_dong, bang
+  noi_dung : jsonb
+}
+profiles ||--o{ du_an : phụ trách
+du_an ||--o{ ho : có
+du_an ||--|{ buoc_du_an : gồm 15
+du_an ||--o{ giay_to_buoc : lưu
+ho ||--o{ thua_dat : có
+ho ||--o{ kiem_dem : có
+ho ||--o{ phuong_an : tính
+ho ||--|{ buoc_ho : gồm 15
+ho ||--o{ chi_tra : nhận
+ho ||--o{ giay_to_buoc : lưu
+@enduml
+
+@startuml tuan-tu-tinh
+!include common.inc
+actor "Cán bộ GPMB" as CB
+participant "Màn hình hộ\n(page.tsx)" as UI
+participant "Server Action\nluuPhuongAn" as SA
+participant "Bộ tính\ntinhHo()" as E
+database "Supabase\n(Postgres + RLS)" as DB
+CB -> UI : Mở hồ sơ hộ
+UI -> DB : đọc hộ, thửa đất, kiểm đếm, tham số
+DB --> UI : dữ liệu (chỉ dự án mình phụ trách)
+UI -> E : tinhHo(hộ, thửa, hoa màu, tham số)
+E --> UI : các khoản và tổng
+UI --> CB : bảng khoản, cách tính, cảnh báo
+CB -> SA : Lưu thành phương án
+SA -> DB : đọc lại dữ liệu
+SA -> E : tinhHo(...) (tính lại ở máy chủ)
+E --> SA : kết quả
+SA -> DB : thêm phuong_an (phiên bản mới)
+DB --> SA : ok (hoặc từ chối nếu không có quyền)
+SA --> CB : "Đã lưu phiên bản n"
+@enduml
