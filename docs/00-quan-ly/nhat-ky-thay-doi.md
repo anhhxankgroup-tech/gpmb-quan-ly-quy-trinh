@@ -12,3 +12,4 @@ Sinh từ `git log` bằng tập lệnh của dự án.
 | 3082334 | 02/12/2026 09:30 | Hoàng Xuân Anh | feat: biểu tổng hợp theo đợt, xuất CSV, báo cáo tuần xuất Word |
 | 97b1a0b | 02/12/2026 09:30 | Hoàng Xuân Anh | feat(quan-tri): người dùng, phân quyền, gán cán bộ, tham số tính, nhật ký |
 | ebac493 | 02/12/2026 09:32 | Hoàng Xuân Anh | docs: README; test: kiểm thử tích hợp Supabase; chore: tập lệnh nạp dữ liệu mẫu và lập báo cáo kiểm thử |
+| b12e66e | 02/12/2026 09:39 | Hoàng Xuân Anh | docs: tài liệu dự án (yêu cầu, thiết kế, kiểm thử, hướng dẫn) và báo cáo kiểm thử từ kết quả chạy thật |
